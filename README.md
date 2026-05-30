@@ -32,14 +32,15 @@
 
 ## Steps Completed
 
-| Step | Action 
-| 1 | Downloaded and installed Cursor IDE 
-| 2 | Installed Claude Code extension and logged in 
-| 3 | Installed Codex extension and logged in 
-| 4 | Created public GitHub account and repository 
-| 5 | Cloned repository and opened in Cursor 
-| 6 | Created and wrote this README.md 
-| 7 | Committed and pushed to GitHub 
+| Step | Action |
+|------|--------|
+| 1 | Downloaded and installed Cursor IDE |
+| 2 | Installed Claude Code extension and logged in |
+| 3 | Installed Codex extension and logged in |
+| 4 | Created public GitHub account and repository |
+| 5 | Cloned repository and opened in Cursor |
+| 6 | Created and wrote this README.md |
+| 7 | Committed and pushed to GitHub |
 
 ---
 
