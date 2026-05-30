@@ -57,21 +57,3 @@ and I wasn't sure which one to install.
 widely used one, then verified it by checking the publisher name.
 
 ---
-
-## Reflection
-
-This assignment required me to independently navigate developer tools I hadn't 
-used before. As an AI engineering student with a background in GA4, GTM, and 
-marketing analytics, I'm comfortable learning new technical tools quickly — 
-but this was my first time setting up a code editor and using GitHub in this way.
-
-The process reinforced something I believe in: you don't need prior experience 
-with a tool to figure it out. You need the patience to search, try, and document.
-
----
-
-## Repository Contents
-
-- `README.md` — This file. Full documentation of the setup process.
-
----
